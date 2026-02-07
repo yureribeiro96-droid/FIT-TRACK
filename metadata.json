@@ -1,0 +1,7 @@
+{
+  "name": "FitTrack Pro - Personal Trainer Hub",
+  "description": "A comprehensive dashboard for personal trainers to manage student lists, track physical evolutions with charts, and get AI-powered training insights.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
